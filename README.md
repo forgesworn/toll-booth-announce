@@ -6,6 +6,8 @@
 
 Announce your [toll-booth](https://github.com/forgesworn/toll-booth) service on Nostr for decentralised paid API discovery.
 
+**Needs:** Node.js and an existing toll-booth service. Nostr relays and a Nostr secret key to sign the announcement; payments use that service's Lightning backend.
+
 Publishes a [kind 31402](https://github.com/forgesworn/402-announce) event so AI agents and clients can find your API without a centralised registry.
 
 ## Install

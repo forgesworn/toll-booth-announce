@@ -2,6 +2,8 @@
 
 > Bridge between toll-booth (L402 middleware) and 402-announce (Nostr service discovery)
 
+Needs: Node.js and an existing toll-booth service. Nostr relays and a Nostr secret key to sign the announcement; payments use that service's Lightning backend.
+
 toll-booth-announce maps your toll-booth configuration to a kind 31402 Nostr event,
 automatically announcing your paid API for decentralised discovery. It publishes a signed Nostr
 event (kind 31402, the HTTP service descriptor) with multi-transport URLs for censorship resistance.
