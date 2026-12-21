@@ -13,8 +13,8 @@ importers:
         version: 2.3.1(typescript@6.0.3)
     devDependencies:
       '@forgesworn/toll-booth':
-        specifier: ^6.2.0
-        version: 6.5.2(typescript@6.0.3)
+        specifier: ^7.1.0
+        version: 7.1.0(typescript@6.0.3)
       '@types/node':
         specifier: ^25.6.0
         version: 25.9.13
@@ -46,8 +46,8 @@ packages:
     resolution: {integrity: sha512-BMp191drFdwUb1S1shidNJEw63POpcbeHcMPx+4+OhT7M4kih2YAxYE0E/wZPazqcYT/HJcV067nv2GN9GfUqg==}
     engines: {node: '>=22.13'}
 
-  '@forgesworn/toll-booth@6.5.2':
-    resolution: {integrity: sha512-8odn9EMfyTjXVyop8At4UB6ihzWsHqDdF5dHAYjYc1raqIype5lZZKvli48LIrctu/9KHaMkTMNhd2DR8MbaDA==}
+  '@forgesworn/toll-booth@7.1.0':
+    resolution: {integrity: sha512-+41qdL93cwaH1M4BSDvJCRU/uismMUtfj96u70M64vSOKhpUL2lg8H8ePDRPJUinaR6sOKTG/ZJD5KG+n0mSuQ==}
     engines: {node: '>=22.13'}
     hasBin: true
     peerDependencies:
@@ -572,7 +572,7 @@ snapshots:
 
   '@forgesworn/qr@0.2.0': {}
 
-  '@forgesworn/toll-booth@6.5.2(typescript@6.0.3)':
+  '@forgesworn/toll-booth@7.1.0(typescript@6.0.3)':
     dependencies:
       '@cashu/cashu-ts': 4.13.0
       '@forgesworn/nwc-kit': 0.1.9(typescript@6.0.3)
