@@ -13,8 +13,8 @@ importers:
         version: 2.3.1(typescript@6.0.3)
     devDependencies:
       '@forgesworn/toll-booth':
-        specifier: ^6.2.0
-        version: 6.5.2(typescript@6.0.3)
+        specifier: ^7.4.0
+        version: 7.4.0(typescript@6.0.3)
       '@types/node':
         specifier: ^25.6.0
         version: 25.9.13
@@ -34,20 +34,20 @@ packages:
     resolution: {integrity: sha512-k/ZBc0uPBqbXC03x6+0/C5AyIN7D1MyLxTTrgKe1nvk7Tk9s/vjr+alx/Wh2FI2KMKjnJ9TjG0Hgn+Pj0AFXJA==}
     engines: {node: '>=18'}
 
-  '@cashu/cashu-ts@4.13.0':
-    resolution: {integrity: sha512-xbQR8xuF9iAkaMTOk944k7tjicGlvM1+dcxyYkkx/SGZj8O0lPJcUcFzSw6uDqmpJ06VrWLUCEXTwhnUleEQLg==}
+  '@cashu/cashu-ts@4.14.1':
+    resolution: {integrity: sha512-sVtWlYh35aQuGwaHdcHDJcD8LstNsqZo38+HjJYzLwE3FohwIJWRVhJVnI0YwJ0y3s7eMwppo5SZmxD79iE8EA==}
     engines: {node: '>=22.4.0'}
 
   '@forgesworn/nwc-kit@0.1.9':
     resolution: {integrity: sha512-XmszWLHjYWztbBENgerjFizZiB1Qzg8VTcFhW6QynT1c2xvp6DVByzY6s5VZLo4myq6JIdWZ8AG1VRerG6KyWA==}
     engines: {node: '>=22'}
 
-  '@forgesworn/qr@0.2.0':
-    resolution: {integrity: sha512-BMp191drFdwUb1S1shidNJEw63POpcbeHcMPx+4+OhT7M4kih2YAxYE0E/wZPazqcYT/HJcV067nv2GN9GfUqg==}
+  '@forgesworn/qr@0.3.17':
+    resolution: {integrity: sha512-o0pB659KOF//9Uq70gh6kT/lQOomxJOr3ZDBVbRwo0MPnCnhmWayiXQ6mctiQ4wrvPv+FKKQhRR7WEQElXYvsw==}
     engines: {node: '>=22.13'}
 
-  '@forgesworn/toll-booth@6.5.2':
-    resolution: {integrity: sha512-8odn9EMfyTjXVyop8At4UB6ihzWsHqDdF5dHAYjYc1raqIype5lZZKvli48LIrctu/9KHaMkTMNhd2DR8MbaDA==}
+  '@forgesworn/toll-booth@7.4.0':
+    resolution: {integrity: sha512-ol+XYi8S5NRVxJFIcmWt1Ge8x2lKo9J+Gg7EyADv2Ui4rri8m0rX1TiCxF+E6HcNwtTxH03fNlkVu89W5FLeEg==}
     engines: {node: '>=22.13'}
     hasBin: true
     peerDependencies:
@@ -210,6 +210,9 @@ packages:
   '@scure/base@2.4.0':
     resolution: {integrity: sha512-thZ1TuJwFwBblOhgsjDKvvGirBxNp+wSvY/DR6tJBJOTDhdAAcHJ8Vbr2eFnqaxeca4+t0i9KBf+uHYGWwZORg==}
 
+  '@scure/base@2.5.1':
+    resolution: {integrity: sha512-pi38Cjk4fPUzffos11L3gf7w5WQMcY1PUG96T7FNb7OOdUxpvJaKg/SCSU/O8xaDqoJdcfDj1w3bz75wYW6fqQ==}
+
   '@scure/bip32@2.0.1':
     resolution: {integrity: sha512-4Md1NI5BzoVP+bhyJaY3K6yMesEFzNS1sE/cP+9nuvE7p/b0kx9XbpDHHFl8dHtufcbdHRUUQdRqLIPHN/s7yA==}
 
@@ -271,8 +274,8 @@ packages:
     resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==}
     engines: {node: '>=12.0.0'}
 
-  farrier-kit@1.1.3:
-    resolution: {integrity: sha512-vxtRLVJXRNwpX4sAxt0Yg/VJm7LnV9+JreZcmm3VKnbqABrmZi/HqcMOSLYWs0hCMBJuE0nYZAChSUaLXm6Kvw==}
+  farrier-kit@1.1.4:
+    resolution: {integrity: sha512-aCbuNw+G+IgK6JR6Z5xu5OAlQ9p7LcSLFZBcYDW5HIant31W6gXFOd42ecJJAnYHOwGX+Ti0n6d69s7+n4w3Qg==}
     engines: {node: '>=18.0.0'}
 
   fdir@6.5.0:
@@ -557,11 +560,11 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@cashu/cashu-ts@4.13.0':
+  '@cashu/cashu-ts@4.14.1':
     dependencies:
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
-      '@scure/base': 2.4.0
+      '@scure/base': 2.5.1
       '@scure/bip32': 2.4.0
 
   '@forgesworn/nwc-kit@0.1.9(typescript@6.0.3)':
@@ -570,17 +573,17 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@forgesworn/qr@0.2.0': {}
+  '@forgesworn/qr@0.3.17': {}
 
-  '@forgesworn/toll-booth@6.5.2(typescript@6.0.3)':
+  '@forgesworn/toll-booth@7.4.0(typescript@6.0.3)':
     dependencies:
-      '@cashu/cashu-ts': 4.13.0
+      '@cashu/cashu-ts': 4.14.1
       '@forgesworn/nwc-kit': 0.1.9(typescript@6.0.3)
-      '@forgesworn/qr': 0.2.0
+      '@forgesworn/qr': 0.3.17
       '@lnurlcash/kit': 0.21.2
-      '@scure/base': 2.4.0
+      '@scure/base': 2.5.1
       better-sqlite3: 13.0.3
-      farrier-kit: 1.1.3
+      farrier-kit: 1.1.4
       macaroon: 3.0.4
     transitivePeerDependencies:
       - typescript
@@ -598,7 +601,7 @@ snapshots:
     dependencies:
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
-      '@scure/base': 2.4.0
+      '@scure/base': 2.5.1
       '@scure/bip32': 2.4.0
 
   '@noble/ciphers@2.1.1': {}
@@ -675,6 +678,8 @@ snapshots:
 
   '@scure/base@2.4.0': {}
 
+  '@scure/base@2.5.1': {}
+
   '@scure/bip32@2.0.1':
     dependencies:
       '@noble/curves': 2.0.1
@@ -734,7 +739,7 @@ snapshots:
 
   expect-type@1.4.0: {}
 
-  farrier-kit@1.1.3:
+  farrier-kit@1.1.4:
     dependencies:
       '@noble/hashes': 1.8.0
 
